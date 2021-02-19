@@ -1,5 +1,6 @@
 ### This short guide will navigate you through the steps required in order to make a provider for monkey-dl
 Notes:
+* I have cloned the repo into a folder named monkey_dl, so imports use that
 * This guide will only cover websites that don't use the cloudflare antibot page.
 * If you want to learn how to scrape websites this is not the place you are looking for, go [here](https://www.scrapingbee.com/blog/web-scraping-101-with-python/#3-requests--beautifulsoup) instead
 * If you want to test your code (smth you should want to do) then copy paste the monkey_dl folder to the site-packages folder. [here](https://www.kite.com/python/answers/how-to-find-site-packages-in-python#:~:text=Use%20site.,-getusersitepackages()%20to&text=USER_SITE%20to%20specify%20the%20package,user%2Dspecific%20site%2Dpackages.) is how to find that folder.
