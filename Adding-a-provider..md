@@ -6,6 +6,7 @@ Notes:
 
 #### Step 1
 Of course you need a website you want to add support for.
+
 So once you have found your desired website, you can move on to [step two](#step-2)
 
 #### Step 2
